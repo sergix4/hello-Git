@@ -8,6 +8,6 @@ package com.mycompany.hellogit;
 public class HelloGit {
 
     public static void main(String[] args) {
-        System.out.println("Ahora estoy cambiando el fichero, esto está demasiado bacanoo");
+        System.out.println("new Ahora estoy cambiando el fichero, esto está demasiado bacanoo");
     }
 }
